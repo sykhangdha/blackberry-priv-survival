@@ -142,7 +142,7 @@ The **Magick-Fill** userscript is intended to reduce rendering overhead by strip
 
 ## Download
 
-[Download Magick-Fill](https://cdn.discordapp.com/attachments/1138675110723727416/1537402358508818492/magick-fill.js)
+[Download Magick-Fill](https://raw.githubusercontent.com/sykhangdha/blackberry-priv-survival/refs/heads/main/magick-fill.js)
 
 ## Script Features
 
